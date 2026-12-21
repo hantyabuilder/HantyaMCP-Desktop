@@ -1,0 +1,38 @@
+{
+  "mcpServers": {
+    "hantya-toolkit": {
+      "command": "node",
+      "args": ["mcp-servers/hantya-toolkit-mcp.mjs"],
+      "env": {},
+      "description": "Real built-in local stdio MCP server (runtime info, ERP margin calculator, ads auditor, JSON schema validator)."
+    },
+    "erpnext-mcp": {
+      "command": "uvx",
+      "args": ["frappe-mcp-server"],
+      "env": {
+        "ERPNEXT_URL": "https://erp.example.com",
+        "ERPNEXT_API_KEY": "YOUR_ERPNEXT_API_KEY",
+        "ERPNEXT_API_SECRET": "YOUR_ERPNEXT_API_SECRET"
+      },
+      "description": "ERPNext / Frappe MCP server over stdio."
+    },
+    "google-ads-mcp": {
+      "command": "uv",
+      "args": ["run", "--directory", "/path/to/google-ads-mcp", "server.py"],
+      "env": {
+        "GOOGLE_ADS_DEVELOPER_TOKEN": "YOUR_DEVELOPER_TOKEN",
+        "GOOGLE_ADS_CUSTOMER_ID": "1234567890",
+        "GOOGLE_APPLICATION_CREDENTIALS": "/path/to/service-account.json"
+      },
+      "description": "Google Ads GAQL reporting MCP server."
+    },
+    "remote-mcp-gateway": {
+      "url": "https://mcp.example.com/sse",
+      "transport": "sse",
+      "headers": {
+        "Authorization": "Bearer YOUR_REMOTE_TOKEN"
+      },
+      "description": "Remote MCP server using HTTP/SSE transport."
+    }
+  }
+}

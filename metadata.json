@@ -1,0 +1,6 @@
+{
+  "name": "HantyaMCP Desktop",
+  "description": "Lightweight cross-platform MCP Client and Multi-Agent AI Host built with Tauri v2, Rust, React, and Tailwind CSS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
